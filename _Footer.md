@@ -1,1 +1,1 @@
-[Twitter](x.com/JayDeRonB)
+[Twitter](https://www.x.com/JayDeRonB)
