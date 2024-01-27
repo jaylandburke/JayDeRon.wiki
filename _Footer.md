@@ -1,1 +1,1 @@
-[Twitter](https://www.x.com/JayDeRonB)
+[Twitter](https://www.x.com/JayDeRonB) | [YouTube](https://www.youtube.com/@jayderon)
