@@ -1,4 +1,4 @@
-Today is 2 Feb 2024.
+Today is 1 Feb 2024.
 
 Today in class I was thinking about ways to start a business and how I could go about it.
 
