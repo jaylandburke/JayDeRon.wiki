@@ -11,6 +11,7 @@ I want to learn them in this order:
 * Copy Writing
 * Content Writing
 * Facebook/Google Ads
+* Chat-GPT Prompting
 * WordPress
 * Product Development
 
