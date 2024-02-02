@@ -25,3 +25,7 @@ The list I've come up with is:
 * WordPress
 
 All of these falls under some form of marketing but at this point it's what I'm interested in most. And probable have the most potential in.
+
+I don't do anything because I have no skills, but I have no skills because I don't do anything.
+
+The cycle is repeating it self.
