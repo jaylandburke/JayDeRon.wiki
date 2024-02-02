@@ -20,4 +20,4 @@ The rule states that the most learning comes in the first 20 hours of doing some
 
 This means 20 hours of deep work and focus.
 
-Not having these skills right now is my barrier to execution, so to overcome it I have to lean them.
+Not having these skills right now is my barrier to execution, so to overcome it I have to learn them.
