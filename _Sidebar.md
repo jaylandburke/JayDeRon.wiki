@@ -13,3 +13,4 @@
 * [First Steps](https://github.com/jaylandburke/JayDeRon/wiki/First-Steps%3F)
 * [Rapid Prototyping](https://github.com/jaylandburke/JayDeRon/wiki/Rapid-prototyping)
 * [Mini Project](https://github.com/jaylandburke/JayDeRon/wiki/Mini-Project)
+* [New Plan but Old Barriers to Execution](https://github.com/jaylandburke/JayDeRon/wiki/New-Plan-but-old-barriers-to-Execution)
